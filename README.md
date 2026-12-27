@@ -2,7 +2,7 @@
 
 Personal portfolio of Sai Narendra Joshi, a computer science undergraduate building web apps and machine learning projects.
 
-Live site: https://saish118.github.io/My-Portfolio/
+Live site: https://sai-joshi.vercel.app/
 
 Built with plain HTML, CSS and JavaScript. There is no build step: open `index.html` in a browser to run it.
 
